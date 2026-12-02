@@ -154,11 +154,13 @@ You can view global scores using two primary methods:
 # Changelog
 
 ## Version 1.1.1
-### ???
+### 12.02.2026
 
 - Fixed bug where, in Klondike and Spiderette, arbitrary stacks could be sorted into banks if the first card was a valid match
 - Fixed bug where, in Spiderette, undoing moves in a particular way would cause issues with scoring
+- Potential fix for issue where scoreboard scores wouldn't register after playing a game
 - Added 'Folded' deck (front and back) to the base card roster, from DPS2004 (Daphne S.)
+- Added 'Ace Order' setting to Klondike, Spiderette, and Yukon
 - Fixed bug where clicking on an empty deck in Klondike would add a move, although no action was taken
 - Fixed potential crash where the 'change category' SFX may be accidentally overwritten during a game
 - Added missing scoring info for 2-Draw games in Klondike's tutorial slides
