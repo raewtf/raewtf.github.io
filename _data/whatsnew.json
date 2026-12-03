@@ -1,5 +1,25 @@
 [
 	{
+		"date":"12.03.2026",
+		"text":"<i>Labsylle</i>, <i>Rae's Solitaire</i>, <i>HEXA</i>, and <i>RowBot Rally 2</i> are all up for nominations in the Playdate Community Awards! You can learn more <a href=\"https://bsky.app/profile/rae.wtf/post/3n3rgegkasc2i\">from my Bluesky post</a>, and <a href=\"https://forms.gle/V6gvqByJ1FqrGG8GA\">you can vote here</a>. I'd appreciate your support!"
+	},
+	{
+		"date":"12.02.2026",
+		"text":"A quick patch for my solitaire game is live now! Buncha bug fixes, a new deck of cards, and a couple other tweaks to hopefully make it a nicer experience. Here's the <a href=\"https://rae.wtf/manuals/raes-solitaire#changelog\">changelog</a>!",
+	},
+	{
+		"date":"11.29.2026",
+		"text":"<i>HEXA</i> is <a href\"https://s.team/a/4581230\">on sale on Steam</a>, for its cheapest price there yet! Pick up an addicting logic puzzle game for just under $5."
+	},
+	{
+		"date":"11.28.2026",
+		"text":"<i>HEXA v2.3.4 is live! Very small patch, to fix up some missing JP glyphs, and to adjust the default volume levels a tad.",
+	},
+	{
+		"date":"11.26.2026",
+		"text":"<i>RowBot Rally</i> is part of a bundle with 8 other incredible, no-AI Playdate titles! Runs until December 2nd. You can <a href=\"https://itch.io/b/4036/playdate-console-noai-bundle\">pick it up on Itch.io</a>."
+	},
+	{
 		"date":"11.05.2026",
 		"text":"My Playdate games are (mostly) all discounted as part of the Catalog Fall Sale! You can visit my <a href=\"https://play.date/games/studios/wtf.rae/\">Catalog studio page</a> to see what's available. (Sale ends November 19th!)",
 	},
