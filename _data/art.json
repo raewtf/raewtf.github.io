@@ -4,7 +4,7 @@
 		"date":"12.03.2026",
 		"featured":false,
 		"in_art":false,
-		"focus":"center",
+		"focus":"top",
 		"type":"Poster",
 		"link_view":"/images/20261203_pdca2026_labsylle.png",
 		"alt_view":"For your consideration, in the 2026 Playdate Community Awards...Labsylle! Text on-screen says 'Use your words, and nominate Labsylle for something nice in this Playdate Community Awards show!'. The featured categories are 'Best Puzzle Game', 'Best Sound Design', 'Outstanding Technical Achievement in an SDK Game' (it's a PC game, too, y'know!), 'Accomplishment in Accessibility', and 'Outstanding Use of Crank'."
@@ -54,7 +54,7 @@
 		"date":"11.13.2026",
 		"featured":true,
 		"in_art":true,
-		"focus":"top",
+		"focus":"15%",
 		"type":"Drawing",
 		"link_view":"/images/20261113_mothsayshello.png",
 		"alt_view":"Doodle of an anthro moth. She's wearing a T-shirt, jean shorts, and some sneakers. She's looking at the viewer, leaned forward with one hand on her knee, and is waving 'hello'."
