@@ -1,5 +1,55 @@
 [
 	{
+		"name":"2026 Playdate Community Awards: <i>Labsylle</i>",
+		"date":"12.03.2026",
+		"featured":false,
+		"in_art":false,
+		"focus":"center",
+		"type":"Poster",
+		"link_view":"/images/20261203_pdca2026_labsylle.png",
+		"alt_view":"For your consideration, in the 2026 Playdate Community Awards...Labsylle! Text on-screen says 'Use your words, and nominate Labsylle for something nice in this Playdate Community Awards show!'. The featured categories are 'Best Puzzle Game', 'Best Sound Design', 'Outstanding Technical Achievement in an SDK Game' (it's a PC game, too, y'know!), 'Accomplishment in Accessibility', and 'Outstanding Use of Crank'."
+	},
+	{
+		"name":"2026 Playdate Community Awards: <i>HEXA</i>",
+		"date":"12.03.2026",
+		"featured":false,
+		"in_art":false,
+		"focus":"center",
+		"type":"Poster",
+		"link_view":"/images/20261203_pdca2026_hexa.png",
+		"alt_view":"For your consideration, in the 2026 Playdate Community Awards...HEXA! Text on-screen says 'Hello! This game is a couple years old by now. However, it's been through a lot! Tons of new modes have been added, the game got ported all the way over to personal computers (even launching on Steam!), and this year, full support for the Japanese language was added. So, in this Playdate Community Awards show, it would be cool if you gave HEXA your vote for... Best Continued Support. (Can you tell I had to pad this one a bit?)'."
+	},
+	{
+		"name":"2026 Playdate Community Awards: <i>Rae's Solitaire</i>",
+		"date":"12.03.2026",
+		"featured":false,
+		"in_art":false,
+		"focus":"center",
+		"type":"Poster",
+		"link_view":"/images/20261203_pdca2026_solitaire.png",
+		"alt_view":"For your consideration, in the 2026 Playdate Community Awards...Rae's Solitaire! Text on-screen says 'Why not draw a nice nomination for my nice solitaire game, in this Playdate Community Awards show?'. The featured categories are 'Best Puzzle Game', 'Best Sound Design', 'Accomplishment in Accessibility', and 'Outstanding Use of Crank'."
+	},
+	{
+		"name":"2026 Playdate Community Awards: <i>RowBot Rally 2</i>",
+		"date":"12.03.2026",
+		"featured":false,
+		"in_art":false,
+		"focus":"center",
+		"type":"Poster",
+		"link_view":"/images/20261203_pdca2026_pesto.png",
+		"alt_view":"For your consideration, in the 2026 Playdate Community Awards...RowBot Rally 2! Text on-screen says 'The thrilling sequel...that doesn't exist yet, would still appreciate your vote in this Playdate Community Awards show!'. The featured category is 'Most Anticipated Game'."
+	},
+	{
+		"name":"Hazy 64",
+		"date":"11.27.2026",
+		"featured":false,
+		"in_art":true,
+		"focus":"center",
+		"type":"Drawing",
+		"link_view":"/images/20261127_hazy64.png",
+		"alt_view":"Drawing of a human lady with purple hair, wearing some Nintendo 64-themed clothing. There's a large bow in her pony tail rocking the N64 logo colors, a shirt with the design of the controller on it, and shorts that resemble the console itself (with the controller ports, power controls, and memory expansion bay)."
+	},
+	{
 		"name":"Moth Says Hello",
 		"date":"11.13.2026",
 		"featured":true,

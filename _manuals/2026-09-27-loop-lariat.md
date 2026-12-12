@@ -78,6 +78,26 @@ In Practice, you can play at your own pace, for as long as you'd like. There are
 
 # Changelog
 
+## Version 2.0.0
+### 01.26.2027
+
+- 'Style' option and 'Statistics' screen are now available in French
+- Daily Run can no longer be re-played after finishing a game that day
+- Fixed bug where, if SFX were disabled, they couldn't be re-enabled on next boot
+- Fixed bug where, upon exiting a game, the main title music would not start back up again in the mode select scene
+- Starting a game of Arcade now prompts you to choose your 'starting time', instead of your 'time limit'
+- English: in the credits, "LÖVE2D" has the little accent mark now
+- Added control guide to the first screen ("Press A (or whatever) to begin")
+
+Windows/macOS/Linux:
+- 'Remap Keyboard' option can no longer be triggered using a gamepad
+- 'Hold your horses!' on the pause screen changed to 'Hold yer horses!' (important)
+- Removed stray pixel on the color background image in Options
+
+Playdate:
+- Fixed fade animation between scenes, to be a bit less jumpy as it kicks in
+- LÖVE2D credits no longer render (since they're not relevant in this version)
+
 ## Version 1.0.1
 ### 09.28.2026
 
