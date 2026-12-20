@@ -61,7 +61,7 @@ layout: null
 		{% if game.frontpage == true %}
 			<div class="featured_box">
 				<div class="box_content">
-					<div style="display: flex; align-items: center; justify-content: space-between">
+					<div style="display: flex; align-items: center; justify-content: space-between;">
 					<h1>{{ game.name }}</h1>
 					<h3>{{ game.date }}</h3>
 					</div>
@@ -101,7 +101,7 @@ layout: null
 		{% if trinket.frontpage == true %}
 			<div class="featured_box">
 				<div class="box_content">
-					<div style="display: flex; align-items: center; justify-content: space-between">
+					<div style="display: flex; align-items: center; justify-content: space-between;">
 					<h1>{{ trinket.name }}</h1>
 					<h3>{{ trinket.date }}</h3>
 					</div>
@@ -148,52 +148,16 @@ layout: null
 			</div>
 		{% endif %}
 	{% endfor %}
+	<!-- commissions! -->
 	<div class="featured_box">
 		<div class="box_content">
-			<div style="display: flex; align-items: center; justify-content: space-between">
-			<h1>{{ trinket.name }}</h1>
-			<h3>{{ trinket.date }}</h3>
+			<div style="display: flex; align-items: center; justify-content: space-between;">
+			<h1>Commissions are open!</h1>
 			</div>
-			<h2>{{ trinket.short_desc }}</h2>
-			<p>{{ trinket.long_desc }}</p>
-			{% if trinket.link_browser %}
-				<a href="{{ trinket.link_browser }}">Visit in your web browser</a>
-			{% endif %}
-			{% if trinket.link_youtube_pt_1 %}
-				<a href="{{ trinket.link_youtube_pt_1 }}">Watch Part 1 on YouTube</a>
-			{% endif %}
-			{% if trinket.link_youtube_pt_2 %}
-				<a href="{{ trinket.link_youtube_pt_2 }}">Watch Part 2 on YouTube</a>
-			{% endif %}
-			{% if trinket.link_youtube %}
-				<a href="{{ trinket.link_youtube }}">Watch the video on YouTube</a>
-			{% endif %}
-			{% if trinket.link_catalog %}
-				<a href="{{ trinket.link_catalog }}">Buy it in Playdate Catalog</a>
-			{% endif %}
-			{% if trinket.link_catalog_wishlist %}
-				<a href="{{ trinket.link_catalog_wishlist }}">Wishlist it in Playdate Catalog</a>
-			{% endif %}
-			{% if trinket.link_itch %}
-				<a href="{{ trinket.link_itch }}">Get it on Itch.io</a>
-			{% endif %}
-			{% if trinket.link_itch_wishlist %}
-				<a href="{{ trinket.link_itch_wishlist }}">Wishlist it on Itch.io</a>
-			{% endif %}
-			{% if trinket.link_itch_jam %}
-				<a href="{{ trinket.link_itch_jam }}">Jam version on Itch.io</a>
-			{% endif %}
-			{% if trinket.link_postmortem %}
-				<a href="{{ trinket.link_postmortem }}">Read about it on the blog</a>
-			{% endif %}
-			{% if trinket.link_download %}
-				<a href="{{ trinket.link_download }}">Download</a>
-			{% endif %}
-			{% if trinket.link_github %}
-				<a href="{{ trinket.link_github }}">Source code on GitHub</a>
-			{% endif %}
+			<p>Drawings? Animations? You name it, I can draw it! Probably. The important thing is: if you'd like a cool drawing, my commissions are open! There's more info, rates, and some example drawings, on the dedicated page.</p>
+			<a href="../commissions">Grab a commission!</a>
+			<a href="../art">Other recent drawings</a>
 		</div>
-		<img class="box_image" src="{{ trinket.preview }}" alt="{{ trinket.preview_alt }}" />
 	</div>
 	<div class="side_by_side">
 		<div class="side_1">
